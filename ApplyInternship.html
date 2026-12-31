@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>INTERNPE IT Solutions - summer/winter Internship Program</title>
+<title>INTERNPE IT Solutions - winter Internship Program</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <meta property="og:title" content="INTERNPE IT Solutions - Summer Internship Program">
@@ -24,14 +24,6 @@ nav .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-c
 .logo{font-size:20px;font-weight:800}.logo span{color:var(--o)}
 .badge{background:var(--g);color:#fff;border-radius:99px;padding:3px 8px;font-size:9px}
 .pill{background:var(--d);color:#fff;border-radius:99px;padding:10px 20px}
-.sale{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin:28px 0;padding:24px 32px;background:var(--d);color:#fff;border:2px dashed #fbbf24;border-radius:24px}
-.off{font-size:clamp(40px,8vw,64px);font-weight:900;color:#fbbf24;line-height:1}
-.sale a{background:var(--g);padding:14px 28px;border-radius:99px;font-weight:700}
-.timer{margin-top:14px}
-.timer p{font-size:12px;font-weight:700;letter-spacing:1px;color:#fbbf24;margin-bottom:6px}
-.timer .row{display:flex;gap:8px}
-.timer .row div{min-width:62px;padding:8px 6px;text-align:center;background:#ffffff14;border:1px solid #fbbf24;border-radius:12px;font-size:11px}
-.timer .row b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
 .box{background:#fff;border-radius:24px;padding:48px 24px;text-align:center;box-shadow:0 10px 25px #0001}
 h1{color:#ff8a05;font-size:clamp(26px,4vw,40px)}
 h2{font-size:clamp(22px,3vw,34px)}
@@ -50,6 +42,17 @@ h2{font-size:clamp(22px,3vw,34px)}
 .offer{background-image:url(images/OfferLetter.png)}
 footer{background:#111827;color:#9ca3af;text-align:center;padding:48px 20px}
 footer a{font-size:22px;margin:0 10px}
+.ny{position:relative;overflow:hidden;margin-top:28px;padding:40px 20px;text-align:center;color:#fff;border-radius:24px;background:linear-gradient(135deg,#0f172a,#3b0764,#0f172a)}
+.ny h2{font-size:clamp(30px,6vw,56px);font-weight:900;background:linear-gradient(90deg,#fbbf24,#fb7185,#a78bfa,#fbbf24);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:300%}}
+.ny i{position:absolute;width:6px;height:6px;border-radius:50%;opacity:0;animation:boom 1.8s ease-out infinite;box-shadow:0 -40px,0 40px,40px 0,-40px 0,28px 28px,-28px 28px,28px -28px,-28px -28px}
+@keyframes boom{0%{transform:scale(0);opacity:1}100%{transform:scale(1.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ny h2,.ny i{animation:none}}
+.ny .tag{letter-spacing:4px;color:#fbbf24;font-weight:700}
+.ny{margin-bottom:28px}
+.ny a{display:inline-block;margin-top:18px;padding:13px 28px;border-radius:99px;background:var(--g);font-weight:700;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.ny a{animation:none}}
 </style>
 </head>
 <body>
@@ -62,22 +65,16 @@ footer a{font-size:22px;margin:0 10px}
 </div></nav>
 
 <main class="wrap" id="apply">
-  <div class="sale">
-    <div class="off">50% OFF</div>
-    <div>
-      <h2>Year End Discount</h2>
-      <p>Internship programs par 50% ki chhoot. Offer 31 December 2026 tak.</p>
-      <div class="timer">
-        <p>OFFER ENDS IN</p>
-        <div class="row">
-          <div><b id="t-d">00</b>Days</div>
-          <div><b id="t-h">00</b>Hours</div>
-          <div><b id="t-m">00</b>Mins</div>
-          <div><b id="t-s">00</b>Secs</div>
-        </div>
-      </div>
-    </div>
-    <a href="#durations">Apply Now</a>
+  <div class="ny">
+    <i style="left:8%;top:30%;color:#fbbf24"></i>
+    <i style="left:90%;top:25%;color:#fb7185;animation-delay:.6s"></i>
+    <i style="left:18%;top:80%;color:#34d399;animation-delay:1.2s"></i>
+    <i style="left:82%;top:78%;color:#60a5fa;animation-delay:.9s"></i>
+    <p class="tag">✨ 2026 ➜ 2027 ✨</p>
+    <h2>Happy New Year 2027</h2>
+    <p>New Year. New Skills. New You. 🚀</p>
+    <p>365 blank pages are waiting. Make page one your first project with InternPe.</p>
+    <a href="#durations">Start Your 2027 Story →</a>
   </div>
   <div class="box">
     <h1>SUMMER / WINTER INTERNSHIP</h1>
@@ -124,32 +121,5 @@ footer a{font-size:22px;margin:0 10px}
   <p>© <span id="year"></span> INTERNPE IT Solutions. All rights reserved.</p>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script>
-(function () {
-  // 31 December 2026, raat 12 baje (India time)
-  var end = Date.parse('2027-01-01T00:00:00+05:30');
-  var id;
-
-  function set(key, value) {
-    document.getElementById('t-' + key).textContent = String(value).padStart(2, '0');
-  }
-
-  function tick() {
-    var s = Math.floor((end - Date.now()) / 1000);
-    if (s <= 0) {
-      document.querySelector('.sale').style.display = 'none'; // offer khatam
-      clearInterval(id);
-      return;
-    }
-    set('d', Math.floor(s / 86400));
-    set('h', Math.floor(s / 3600) % 24);
-    set('m', Math.floor(s / 60) % 60);
-    set('s', s % 60);
-  }
-
-  id = setInterval(tick, 1000);
-  tick();
-})();
-</script>
 </body>
 </html>
